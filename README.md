@@ -12,9 +12,9 @@ Personal engineering portfolio showcasing full-stack systems, OEM automotive sol
   - Lead author of *An Interpretable AI Approach for Predictive Vehicle Maintenance using XGBoost with Explainable AI* (ICADCML-2026, **Springer Nature**).
   - *Quantum Coin Flipping with Agent-Based Execution & Privacy Logging* (under review at **IEEE Access**).
 - **OEM Client Portals & Enterprise Systems:**
-  - JSW Motors Interactive SOP Web Portal
-  - TVS Norton Digital Process Automation System
-  - Volvo Global & Regional Dealership QC Compliance ETL Automation
+  - Customer-experience SOP web portal (Indian automaker)
+  - Showroom sales process platform (two-wheeler OEM)
+  - Cross-border dealership compliance ETL automation (European OEM)
   - Fleet Telemetry Map Dashboard over HiveMQ & MQTT
 - **Mobile & UI Systems:**
   - Aushadhi Health App (Patient management, real-time emergency triage, health records UI)

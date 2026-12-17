@@ -3,8 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soham Mondal — Work</title>
-<meta name="description" content="Soham Mondal, software engineer in Noida. Portals, data pipelines and explainable ML for automotive clients.">
+<title>Soham Mondal — Project Engineer, MSX International</title>
+<meta name="description" content="Soham Mondal is a Project Engineer at MSX International. He builds client portals, data pipelines and explainable ML for automotive OEMs, and has a Springer-published paper on predictive maintenance.">
+<meta name="theme-color" content="#F2ECE1">
+<link rel="canonical" href="https://shozaammm.github.io/portfolio/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23171714'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Impact,sans-serif' font-size='34' fill='%23D5EA3C'%3ESM%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soham Mondal — Project Engineer, MSX International">
+<meta property="og:description" content="Client portals, data pipelines and explainable ML for automotive OEMs. Springer-published researcher.">
+<meta property="og:url" content="https://shozaammm.github.io/portfolio/">
+<meta property="og:image" content="https://shozaammm.github.io/portfolio/assets/photo.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Soham Mondal","jobTitle":"Project Engineer","worksFor":{"@type":"Organization","name":"MSX International"},"alumniOf":"Vellore Institute of Technology","url":"https://shozaammm.github.io/portfolio/","sameAs":["https://github.com/shozaammm","https://www.linkedin.com/in/soham-mondal-281a65253/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -46,7 +56,7 @@ a{color:inherit}
 .hire{font:600 13px/1 var(--body);text-decoration:none;background:var(--lime);color:var(--ink);padding:10px 16px;border-radius:99px;border:1.5px solid var(--ink);white-space:nowrap}
 .counter{position:fixed;right:var(--gut);bottom:18px;z-index:50;font:500 12px/1 var(--mono);display:flex;gap:10px;align-items:center;mix-blend-mode:difference;color:#fff}
 .counter kbd{font:inherit;border:1px solid currentColor;border-radius:4px;padding:2px 6px}
-.progress{position:fixed;left:0;top:0;height:3px;background:var(--lime);z-index:60;width:0;transition:width .2s linear}
+.progress{position:fixed;left:0;top:0;height:3px;background:var(--lime);z-index:60;width:100%;transform:scaleX(0);transform-origin:left;transition:transform .2s linear}
 
 /* ---------- slide frame ---------- */
 .slide{position:relative;min-height:100vh;min-height:100svh;padding:96px var(--gut) 64px;display:flex;flex-direction:column;justify-content:center}
@@ -181,7 +191,7 @@ a{color:inherit}
 .shap{margin-top:clamp(16px,2.5vh,26px);display:grid;gap:10px;max-width:560px}
 .shap .b{display:grid;grid-template-columns:150px 1fr 60px;align-items:center;gap:12px;font:500 13px var(--mono)}
 .shap .bar-bg{height:22px;border:1.5px solid var(--ink);border-radius:6px;overflow:hidden;background:var(--paper-2)}
-.shap .fill{height:100%;width:0;background:var(--lime);transition:width 1.4s var(--ease);transition-delay:calc(var(--d,0)*200ms + 400ms)}
+.shap .fill{height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:var(--lime);transition:transform 1.4s var(--ease);transition-delay:calc(var(--d,0)*200ms + 400ms)}
 .shap .b:nth-child(2) .fill{background:var(--sun)}
 .stats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:clamp(16px,2.5vh,24px)}
 .stat{border:1.5px solid var(--ink);border-radius:10px;padding:10px 12px}
@@ -411,8 +421,8 @@ a{color:inherit}
 .q:nth-child(3){background:var(--paper-2)}
 .q blockquote{font:400 clamp(26px,2.5vw,40px)/1.02 var(--display);text-transform:uppercase}
 .q cite{font:500 12px/1.5 var(--mono);font-style:normal}
-.marquee{margin-top:clamp(20px,4vh,40px);overflow:hidden;border-block:1.5px solid var(--ink);padding:12px 0;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.marquee-in{display:flex;gap:10px;width:max-content;animation:slide 48s linear infinite}
+.marquee{margin-top:clamp(20px,4vh,40px);overflow-x:auto;scrollbar-width:thin;border-block:1.5px solid var(--ink);padding:12px 0;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marquee-in{display:flex;gap:10px;width:max-content;}
 .marquee:hover .marquee-in{animation-play-state:paused}
 @keyframes slide{to{transform:translateX(-50%)}}
 .marquee .tag{font-size:12px;padding:8px 12px;background:var(--paper)}
@@ -742,9 +752,59 @@ a{color:inherit}
   .work-pin{position:relative;height:auto}
   .track{flex-wrap:wrap;transform:none!important}
 }
+.shot.nda{flex:1;min-height:180px;display:grid;place-items:center;border:1.5px dashed currentColor;border-radius:14px;opacity:.55;font:500 12px/1.5 var(--mono);text-align:center;padding:18px;margin-top:auto}
+/* ---------- lab: interactive figures ---------- */
+.badge{left:80%!important;top:2%!important}
+@media(max-width:900px){.badge{left:auto!important;right:0!important;top:-40px!important}}
+.lab-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:start;margin-top:clamp(16px,3vh,32px)}
+.fig{background:var(--ink);color:var(--paper);border-radius:18px;padding:18px 18px 14px;border:1.5px solid var(--ink)}
+.fig figcaption{font:500 12px/1.5 var(--mono);color:#a7a296;margin-top:10px}
+.fig svg{width:100%;height:auto;display:block}
+.sig-line{fill:none;stroke:var(--paper);stroke-width:1.6;vector-effect:non-scaling-stroke}
+.sig-band{fill:rgba(213,234,60,.14)}
+.sig-flag{fill:#ff6b4a}
+.fig-ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.fig-ctl .pill{border-color:var(--lime);color:var(--ink);background:var(--lime)}
+.fig-ctl .pill.ghost{background:transparent;color:var(--paper)}
+.fig-stat{font:500 13px/1.4 var(--mono);color:var(--paper);margin-left:auto;min-height:1.4em}
+.fig-stat b{color:var(--lime)}
+.trace-wrap h3{font:400 clamp(22px,2.2vw,30px)/1 var(--display);text-transform:uppercase;margin-bottom:10px}
+.trace-tools{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 14px}
+.trace-tools button{font:500 11px/1 var(--mono);padding:7px 9px;border-radius:99px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,transform .2s var(--ease)}
+.trace-tools button:hover{transform:translateY(-1px)}
+.trace-tools button[aria-pressed=true]{background:var(--ink);color:var(--lime)}
+.trace-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.trace-list li{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1px solid var(--rule);font:500 13px/1.25 var(--body);color:var(--muted);transition:background .25s,color .25s,border-color .25s,opacity .25s}
+.trace-list li small{font:500 11px var(--mono);opacity:.8;white-space:nowrap}
+.trace-list.filtering li{opacity:.35}
+.trace-list.filtering li.hit{opacity:1;background:var(--lime);color:var(--ink);border-color:var(--ink)}
+.trace-hint{font:500 12px/1.4 var(--mono);color:var(--muted);margin-top:12px;min-height:1.4em}
+@media(max-width:900px){.trace-list{grid-template-columns:1fr}.lab-grid{grid-template-columns:1fr}.fig-stat{margin-left:0;width:100%}}
+/* ---------- design pass 2 ---------- */
+body::after{content:"";position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.07;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-foot{align-items:flex-end}
+.hero-foot p.statement{font:500 clamp(16px,1.45vw,22px)/1.35 var(--body);color:var(--ink);max-width:40ch;margin-left:auto;text-align:left;text-wrap:pretty;letter-spacing:-.005em}
+.hero-foot mark{background:linear-gradient(transparent 58%,var(--lime) 58%);color:inherit;padding:0 2px}
+@media(max-width:900px){.hero-foot p.statement{margin-left:0}}
+.pill.solid{box-shadow:0 6px 0 -2px rgba(23,23,20,.9);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.pill.solid:hover{box-shadow:0 8px 0 -2px rgba(23,23,20,.9)}
+.pill:active{transform:translateY(1px) scale(.98)}
+.hire{transition:transform .2s var(--ease),background .2s}
+.hire:hover{transform:translateY(-1px);background:var(--ink);color:var(--lime)}
+.card,.fig,.row{--mx:50%;--my:50%}
+.card::before,.fig::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(255,255,255,.28),transparent 60%);mix-blend-mode:soft-light}
+.card:hover::before,.fig:hover::before{opacity:1}
+.fig{position:relative;box-shadow:0 24px 40px -24px rgba(23,23,20,.55)}
+.card{position:relative;box-shadow:0 22px 34px -26px rgba(59,67,48,.6)}
+::selection{background:var(--lime);color:var(--ink)}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--lime);color:var(--ink);padding:10px 14px;border-radius:99px;border:1.5px solid var(--ink);font:600 13px var(--body);text-decoration:none;transition:top .2s}
+.skip:focus{top:12px}
 </style>
 </head>
 <body>
+<a class="skip" href="#what">Skip to content</a>
 <div class="progress" id="progress"></div>
 
 <header class="bar" id="bar">
@@ -752,6 +812,7 @@ a{color:inherit}
   <nav class="nav" aria-label="Sections">
     <a href="#stack">Stack</a>
     <a href="#numbers">Impact</a>
+    <a href="#lab">Lab</a>
     <a href="#work">Work</a>
     <a href="#research">Research</a>
     <a href="#record">Record</a>
@@ -759,7 +820,7 @@ a{color:inherit}
     <a href="#beyond">Leadership</a>
     <a href="#contact">Contact</a>
   </nav>
-  <a class="hire" href="#contact">Hire me</a>
+  <a class="hire" href="#contact">Get in touch</a>
 </header>
 
 <div class="counter" aria-hidden="true"><span id="count">01 / 12</span><kbd>←</kbd><kbd>→</kbd></div>
@@ -768,7 +829,7 @@ a{color:inherit}
 
 <!-- 1 · HERO -->
 <section class="slide hero" id="hero" data-title="Hero">
-  <div class="hero-top rv"><span>Software engineer, Noida NCR</span><span>Portfolio, September 2026</span></div>
+  <div class="hero-top rv"><span>Project Engineer · MSX International</span><span>Noida NCR · <time id="ist">--:-- IST</time></span></div>
   <div class="hero-grid">
     <h1 class="name" aria-label="Soham Mondal">
       <span class="mask"><span style="--d:1">Soham</span></span>
@@ -795,7 +856,7 @@ a{color:inherit}
   <div class="hero-foot rv" style="--d:5">
     <a class="pill solid" href="#work">See the work</a>
     <a class="pill" href="assets/Soham_Mondal_CV.pdf" download>Download CV</a>
-    <p>Portals, pipelines and explainable ML<br>for automotive clients. Can start now.</p>
+    <p class="statement">Project Engineer at <mark>MSX International</mark>. I build the portals, pipelines and <mark>explainable models</mark> that automotive teams use daily, and I wrote the <mark>Springer paper</mark> behind one of them.</p>
   </div>
 </section>
 
@@ -808,8 +869,8 @@ a{color:inherit}
     <span class="ln">I make models <span class="hl" style="--d:2;--c:var(--sun)">explain.</span></span>
   </h2>
   <div class="say-foot">
-    <p class="lede rv" style="--d:6">React and Angular front ends. Python jobs that retire spreadsheet marathons. ML that shows its working, so an engineer can check why a part is flagged. Built so far for teams serving BMW, Stellantis, Volvo, JSW Motors and TVS Norton.</p>
-    <div class="clients rv" style="--d:7"><span class="tag">BMW</span><span class="tag">Stellantis</span><span class="tag">Volvo</span><span class="tag">JSW Motors</span><span class="tag">TVS Norton</span><span class="tag">Porsche</span><span class="tag">VinFast</span></div>
+    <p class="lede rv" style="--d:6">React and Angular front ends. Python jobs that retire spreadsheet marathons. ML that shows its working, so an engineer can check why a part is flagged. Built so far for automotive OEM and dealer-network teams at MSX International.</p>
+    <div class="clients rv" style="--d:7"><span class="tag">Luxury cars</span><span class="tag">Mass-market OEMs</span><span class="tag">Two-wheelers</span><span class="tag">Dealer networks</span><span class="tag">After-sales</span></div>
   </div>
 </section>
 
@@ -831,7 +892,7 @@ a{color:inherit}
   <div class="kicker rv"><span>Measured outcomes</span><span>Numbers from supervisors' letters and the paper</span></div>
   <h2 class="h2 ba-title rv" style="--d:1">Before <span class="amp">&amp;</span> after</h2>
   <div class="ba">
-    <div class="ba-row rv" style="--d:2"><div class="lab"><b>Dealer KPI reporting cycle</b>Stellantis DPI program, MSX International</div><span class="old">Weeks</span><span class="arrow">→</span><div class="new" style="--d:2"><b>Days</b></div></div>
+    <div class="ba-row rv" style="--d:2"><div class="lab"><b>Dealer KPI reporting cycle</b>Dealer performance program, MSX International</div><span class="old">Weeks</span><span class="arrow">→</span><div class="new" style="--d:2"><b>Days</b></div></div>
     <div class="ba-row rv" style="--d:3"><div class="lab"><b>Warehouse enquiry errors</b>Master workbook rebuild, MHD Muscat</div><span class="old">Manual</span><span class="arrow">→</span><div class="new" style="--d:3"><b data-count="25" data-pre="−">0</b><small>%</small></div></div>
     <div class="ba-row rv" style="--d:4"><div class="lab"><b>Back-and-forth per enquiry</b>Standardised enquiry script, MHD Muscat</div><span class="old">Ping-pong</span><span class="arrow">→</span><div class="new" style="--d:4"><b data-count="30" data-pre="−">0</b><small>%</small></div></div>
     <div class="ba-row rv" style="--d:5"><div class="lab"><b>Turnaround per batch</b>Same script, measured by the ops team</div><span class="old">Hours</span><span class="arrow">→</span><div class="new" style="--d:5"><b data-count="3" data-pre="−">0</b><small>h each</small></div></div>
@@ -841,93 +902,74 @@ a{color:inherit}
   <p class="note rv" style="--d:7">Sources: MSX International letter (Manoj Negi, Project Head); MHD LLC letter (Majda Al Balushi, HR); ICADCML-2026 paper.</p>
 </section>
 
+
+<!-- 4b · LAB -->
+<section class="slide" id="lab" data-title="Lab">
+  <div class="kicker rv"><span>Two things you can poke</span><span>Simulated signal, not client data</span></div>
+  <h2 class="h2 rv" style="--d:1">Break it, then trace it</h2>
+  <div class="lab-grid">
+    <figure class="fig rv" style="--d:2">
+      <svg id="sigsvg" viewBox="0 0 600 300" role="img" aria-label="Simulated engine coolant temperature with a rolling expected-range band. Flagged samples turn orange.">
+        <polygon id="sigband" class="sig-band" points=""/>
+        <polyline id="sigline" class="sig-line" points=""/>
+        <g id="sigflags"></g>
+      </svg>
+      <div class="fig-ctl">
+        <button class="pill" id="sigInject" type="button">Inject a fault</button>
+        <button class="pill ghost" id="sigPause" type="button" aria-pressed="false">Pause</button>
+        <span class="fig-stat" id="sigStat" aria-live="polite">Watching coolant temperature. Normal.</span>
+      </div>
+      <figcaption>Fig. A rolling three-sigma band on a simulated coolant-temperature stream. The telemetry platform uses richer models; this is the core idea.</figcaption>
+    </figure>
+    <div class="trace-wrap rv" style="--d:3">
+      <h3>Pick a tool, see where I used it</h3>
+      <div class="trace-tools" id="traceTools" role="group" aria-label="Filter projects by tool"></div>
+      <ul class="trace-list" id="traceList"></ul>
+      <p class="trace-hint" id="traceHint" aria-live="polite">Choose one or more tools.</p>
+    </div>
+  </div>
+</section>
+
 <!-- 5 · WORK -->
 <section class="slide work" id="work" data-title="Selected work">
   <div class="work-pin" id="workPin">
     <div class="work-head">
       <h2 class="h2 rv">Selected work</h2>
-      <p class="hint rv" style="--d:1">Keep scrolling, or press →<br>Client figures are blurred</p>
+      <p class="hint rv" style="--d:1">Keep scrolling, or press →<br>Client names and screenshots withheld</p>
     </div>
     <div class="track" id="track">
       <article class="card" style="--d:1;--c:var(--lime)">
-        <div class="meta"><span>01, BMW India</span><span>2026</span></div>
+        <div class="meta"><span>01, Luxury OEM · India</span><span>2026</span></div>
         <h3>4th-level sales dashboard</h3>
         <p>Parts sales against target for eight months, down to the dealer and city. An India map, monthly bars and a written read-out of what the numbers mean. Built from two raw workbooks.</p>
-        <figure class="shot shot-slider" id="bmwSlider" aria-label="BMW dashboard slides">
-          <div class="shot-track" id="bmwTrack">
-            <div class="slide-pane" data-slide="0">
-              <img src="assets/bmw_overview.jpg" alt="BMW sales performance dashboard overview, monthly bars and KPI read-out" loading="lazy" draggable="false">
-              <span class="slide-badge">01 · Performance Overview</span>
-            </div>
-            <div class="slide-pane" data-slide="1">
-              <img src="assets/bmw_geography.jpg" alt="BMW billing geography India map, 105 cities breakdown" loading="lazy" draggable="false">
-              <span class="slide-badge">02 · Billing Geography Map</span>
-            </div>
-          </div>
-          <figcaption>Figures blurred</figcaption>
-          <div class="slider-controls">
-            <button type="button" class="slide-btn" id="bmwPrev" aria-label="Previous slide" title="Previous slide">←</button>
-            <div class="slide-indicators">
-              <button type="button" class="slide-dot active" data-index="0" aria-label="Slide 1: Overview"></button>
-              <button type="button" class="slide-dot" data-index="1" aria-label="Slide 2: Geography"></button>
-            </div>
-            <button type="button" class="slide-btn" id="bmwNext" aria-label="Next slide" title="Next slide">→</button>
-          </div>
-          <span class="slide-hint">Swipe or click →</span>
-        </figure>
+        <figure class="shot nda"><figcaption>Client work · screenshots withheld<br>for confidentiality</figcaption></figure>
         <div class="foot"><span class="tag">HTML/CSS</span><span class="tag">Chart.js</span><span class="tag">Python</span></div>
       </article>
       <article class="card" style="--d:2;--c:var(--leaf)">
-        <div class="meta"><span>02, JSW Motors</span><span>2026</span></div>
-        <h3>APEX experience portal</h3>
+        <div class="meta"><span>02, Automaker · India</span><span>2026</span></div>
+        <h3>Customer-experience SOP portal</h3>
         <p>Engineered an interactive single-page web portal for dealership customer-experience operations: live search, dynamic chapter routing, and responsive architecture.</p>
-        <figure class="shot"><img src="assets/jsw_sop.jpg" alt="JSW Motors APEX portal home" loading="lazy"></figure>
-        <div class="foot"><span class="tag">JavaScript</span><span class="tag">CSS architecture</span><a href="https://shozaammm.github.io/jsw-sop-portal/" target="_blank" rel="noopener">Open live</a></div>
+        <figure class="shot nda"><figcaption>Client work · screenshots withheld<br>for confidentiality</figcaption></figure>
+        <div class="foot"><span class="tag">JavaScript</span><span class="tag">CSS architecture</span></div>
       </article>
       <article class="card" style="--d:3;--c:var(--sun)">
-        <div class="meta"><span>03, JSW Motors</span><span>2026</span></div>
+        <div class="meta"><span>03, Automaker · India</span><span>2026</span></div>
         <h3>HR operations manual</h3>
         <p>Eleven chapters of dealer HR policy, turned into a portal people actually open. A script checks it against the source Word manual so the two never drift.</p>
-        <figure class="shot shot-slider" id="hrSlider" aria-label="JSW HR Operations Manual interactive portal slides">
-          <div class="shot-track" id="hrTrack">
-            <div class="slide-pane" data-slide="0" onclick="openLightbox('assets/jsw_hr.jpg', 'JSW HR Operations Manual portal · 11 Chapters Overview')" title="Click to enlarge" style="cursor:pointer;">
-              <img src="assets/jsw_hr.jpg" alt="JSW HR Operations Manual portal overview" loading="lazy" draggable="false">
-              <span class="slide-badge">01 · Portal Overview</span>
-            </div>
-            <div class="slide-pane" data-slide="1" onclick="openLightbox('assets/jsw_hr_role.png', 'JSW HR Operations Manual · Chapter 2: Role Architecture')" title="Click to enlarge" style="cursor:pointer;">
-              <img src="assets/jsw_hr_role.png" alt="JSW HR Role Architecture" loading="lazy" draggable="false">
-              <span class="slide-badge">02 · Role Architecture (Ch 2)</span>
-            </div>
-            <div class="slide-pane" data-slide="2" onclick="openLightbox('assets/jsw_hr_engagement.png', 'JSW HR Operations Manual · Chapter 8: Employee Engagement &amp; Rewards')" title="Click to enlarge" style="cursor:pointer;">
-              <img src="assets/jsw_hr_engagement.png" alt="JSW HR Employee Engagement &amp; Rewards calendar" loading="lazy" draggable="false">
-              <span class="slide-badge">03 · Engagement &amp; Rewards (Ch 8)</span>
-            </div>
-          </div>
-          <figcaption>Confidential content blurred · 3 Views</figcaption>
-          <div class="slider-controls">
-            <button type="button" class="slide-btn" id="hrPrev" aria-label="Previous slide" title="Previous slide">←</button>
-            <div class="slide-indicators">
-              <button type="button" class="slide-dot active" data-index="0" aria-label="Slide 1: Overview"></button>
-              <button type="button" class="slide-dot" data-index="1" aria-label="Slide 2: Role Architecture"></button>
-              <button type="button" class="slide-dot" data-index="2" aria-label="Slide 3: Engagement"></button>
-            </div>
-            <button type="button" class="slide-btn" id="hrNext" aria-label="Next slide" title="Next slide">→</button>
-          </div>
-          <span class="slide-hint">Swipe or click →</span>
-        </figure>
-        <div class="foot"><span class="tag">JavaScript</span><span class="tag">Python parity check</span><a href="https://shozaammm.github.io/jsw-hr-portal/" target="_blank" rel="noopener">Open live</a></div>
+        <figure class="shot nda"><figcaption>Client work · screenshots withheld<br>for confidentiality</figcaption></figure>
+        <div class="foot"><span class="tag">JavaScript</span><span class="tag">Python parity check</span></div>
       </article>
       <article class="card moss" style="--d:4;--c:var(--moss)">
-        <div class="meta"><span>04, TVS Norton</span><span>2026</span></div>
-        <h3>TVS Paddock sales platform</h3>
+        <div class="meta"><span>04, Two-wheeler OEM</span><span>2026</span></div>
+        <h3>Showroom sales platform</h3>
         <p>A gated React application built for showroom staff across twelve structured workflow stages, with state management from first impression to delivery.</p>
-        <figure class="shot"><img src="assets/tvs.jpg" alt="TVS Paddock sign-in screen" loading="lazy"></figure>
+        <figure class="shot nda"><figcaption>Client work · screenshots withheld<br>for confidentiality</figcaption></figure>
         <div class="foot"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind</span></div>
       </article>
       <article class="card" style="--d:5;--c:var(--lime)">
-        <div class="meta"><span>05, Stellantis India</span><span>2025–26</span></div>
+        <div class="meta"><span>05, Global OEM · India</span><span>2025–26</span></div>
         <h3>Dealer KPI automation</h3>
-        <p>Replaced manual entry for the Dealer Performance Improvement program. Python reads each dealer's sheets and builds the tracker and analysis reports.</p>
+        <p>Replaced manual entry for a dealer performance programme. Python reads each dealer's sheets and builds the tracker and analysis reports.</p>
         <div class="bignum"><b>Weeks<br><span style="font-family:var(--body);font-weight:500">↓</span><br>days</b><span>Monthly reporting turnaround</span></div>
         <div class="foot"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Excel</span></div>
       </article>
@@ -977,7 +1019,7 @@ a{color:inherit}
         <div class="foot"><span class="tag">HiveMQ</span><span class="tag">MQTT</span><span class="tag">Streamlit</span><span class="tag">Python</span></div>
       </article>
       <article class="card" style="--d:8;--c:var(--lime)">
-        <div class="meta"><span>08, Volvo Global</span><span>2025–26</span></div>
+        <div class="meta"><span>08, European OEM · global</span><span>2025–26</span></div>
         <h3>Dealership audit ETL</h3>
         <p>Automated Excel connection and ETL data pipelines to streamline cross-border dealership compliance auditing across India, Japan, Australia, and Panama, replacing manual spreadsheet consolidation.</p>
         <div class="bignum"><b>100+</b><span>Global dealership QC audits automated</span></div>
@@ -1152,19 +1194,9 @@ a{color:inherit}
   <div class="tl">
     <div class="tl-row rv" style="--d:2">
       <time>Dec 2025 – now</time>
-      <h3>MSX International<small>AI Solutions &amp; Software Engineering Intern · Gurugram, India</small></h3>
+      <h3>MSX International<small>Project Engineer, full-time since Oct 2026 · AI Solutions &amp; Software Engineering Intern from Dec 2025 · Gurugram, India</small></h3>
       <div>
-        <p>Extended for performance. Spearheading digitalization of TVS Norton SOP workflow into full-stack interactive platform; automating Stellantis DPI regional KPI tracking in Python/Pandas; BMW IAM analytics and Volvo cross-border compliance ETL pipelines; agentic CLI tooling.</p>
-        <div class="tl-media">
-          <div class="tl-thumb" onclick="openLightbox('assets/linkedin/honda_hq.jpg', 'Site visit to HONDA INDIA HQ · MSX International')" title="Site visit to HONDA INDIA HQ">
-            <img src="assets/linkedin/honda_hq.jpg" alt="Site visit to HONDA INDIA HQ" loading="lazy">
-            <span>Honda HQ Visit</span>
-          </div>
-          <div class="tl-thumb" onclick="openLightbox('assets/linkedin/msxi_materials.jpg', 'Automotive OEM Client Literature &amp; Reporting Packages')" title="OEM Project Literature">
-            <img src="assets/linkedin/msxi_materials.jpg" alt="MSXI project materials" loading="lazy">
-            <span>OEM Reporting</span>
-          </div>
-        </div>
+        <p>Joined full-time in October 2026 after the internship. Building a full-stack SOP platform for a two-wheeler OEM; automating regional dealer KPI tracking in Python/Pandas; after-sales analytics and cross-border dealership compliance ETL pipelines for OEM clients; agentic CLI tooling.</p>
       </div>
     </div>
 
@@ -1631,8 +1663,8 @@ a{color:inherit}
 
 <!-- 11 · CONTACT -->
 <section class="slide dark contact" id="contact" data-title="Contact">
-  <div class="kicker rv"><span>Looking for SDE-1 and full-stack roles in Noida and Gurugram</span><span>Can join immediately</span></div>
-  <a class="write" href="mailto:mondalsoham38@gmail.com?subject=Let%27s%20talk%20about%20a%20role"><span class="mask"><span>Write me</span></span>
+  <div class="kicker rv"><span>Project Engineer at MSX International</span><span>Open to conversations, projects and collaborations</span></div>
+  <a class="write" href="mailto:mondalsoham38@gmail.com?subject=Hello%20Soham"><span class="mask"><span>Write me</span></span>
     <svg viewBox="0 0 100 100" aria-hidden="true"><path d="M8 50 H86 M58 20 L88 50 L58 80" fill="none" stroke="currentColor" stroke-width="9"/></svg><span class="dotty" aria-hidden="true"></span></a>
   <div class="lines rv" style="--d:2">
     <a href="mailto:mondalsoham38@gmail.com"><span>Email</span>mondalsoham38@gmail.com</a>
@@ -1650,7 +1682,7 @@ a{color:inherit}
       <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close modal">✕</button>
     </div>
     <div class="lightbox-content">
-      <img id="lightboxImg" src="" alt="Full view preview">
+      <img id="lightboxImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Full view preview">
     </div>
     <div class="lightbox-foot">
       <span>Official Verified Credential / Visual Portfolio</span>
@@ -1707,7 +1739,7 @@ a{color:inherit}
       requestAnimationFrame(tick);
     });
     root.querySelectorAll('.fill[data-w]').forEach(el => {
-      el.style.width = (parseFloat(el.dataset.w) / 30 * 100) + '%';
+      el.style.transform = 'scaleX(' + (parseFloat(el.dataset.w) / 30) + ')';
     });
   }
   function resetCounters(root) {
@@ -1715,7 +1747,7 @@ a{color:inherit}
     root.querySelectorAll('[data-count]').forEach(el => {
       delete el.dataset.running;
     });
-    root.querySelectorAll('.fill[data-w]').forEach(el => el.style.width = '0');
+    root.querySelectorAll('.fill[data-w]').forEach(el => el.style.transform = 'scaleX(0)');
   }
 
   /* cycling highlights: stack rows and process steps */
@@ -1933,8 +1965,8 @@ a{color:inherit}
   }
 
   /* Initialize interactive card sliders */
-  initCardSlider('bmwSlider', 'bmwTrack', 'bmwPrev', 'bmwNext');
-  initCardSlider('hrSlider', 'hrTrack', 'hrPrev', 'hrNext');
+  
+  
   initCardSlider('predSlider', 'predTrack', 'predPrev', 'predNext');
   initCardSlider('aushadhiSlider', 'aushadhiTrack', 'aushadhiPrev', 'aushadhiNext');
 
@@ -2058,7 +2090,7 @@ a{color:inherit}
     count.textContent = `${pad(idx + 1)} / ${pad(slides.length)}`;
     bar.classList.toggle('on-dark', slides[idx].classList.contains('dark'));
     const max = document.documentElement.scrollHeight - innerHeight;
-    progress.style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+    progress.style.transform = 'scaleX(' + (max > 0 ? scrollY / max : 0) + ')';
     const id = slides[idx].id;
     navLinks.forEach(a => a.classList.toggle('cur', a.getAttribute('href') === '#' + id));
   }
@@ -2086,6 +2118,101 @@ a{color:inherit}
   });
   sizeWork(); onScroll();
 })();
+</script>
+
+<script>
+(() => {
+  /* IST clock */
+  const ist = document.getElementById('ist');
+  const tick = () => { if (ist) ist.textContent = new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'}) + ' IST'; };
+  tick(); setInterval(tick, 20000);
+
+  /* Fault-injection figure */
+  const N = 90, W = 30, K = 3;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+  const gauss = () => (rnd() + rnd() + rnd() + rnd() - 2) * 1.6;
+  let t = 0, inject = 0, firstFlagAt = -1, injectedAt = -1, paused = false;
+  const vals = [], flags = [];
+  const next = () => {
+    let v = 90 + 3 * Math.sin(t / 11) + gauss();
+    if (inject > 0) { v += (9 - inject) * 2.6; inject--; }
+    t++; return v;
+  };
+  for (let i = 0; i < N; i++) { vals.push(next()); flags.push(false); }
+  const band = document.getElementById('sigband'), line = document.getElementById('sigline'), fl = document.getElementById('sigflags');
+  const stat = document.getElementById('sigStat');
+  if (!band) return;
+  const X = i => 10 + i * (580 / (N - 1)), Y = v => 280 - (v - 78) * 6;
+  function step() {
+    vals.shift(); flags.shift();
+    const win = vals.slice(-W), m = win.reduce((a, b) => a + b, 0) / W;
+    const sd = Math.sqrt(win.reduce((a, b) => a + (b - m) ** 2, 0) / W) || 1;
+    const v = next(); vals.push(v);
+    flags.push(Math.abs(v - m) > K * Math.max(sd, 1.1));
+    if (injectedAt >= 0) injectedAt--; if (firstFlagAt >= 0) firstFlagAt--;
+    draw();
+  }
+  function draw() {
+    const up = [], lo = [];
+    for (let i = 0; i < N; i++) {
+      const a = Math.max(0, i - W), w = vals.slice(a, i + 1), m = w.reduce((x, y) => x + y, 0) / w.length;
+      const sd = Math.max(Math.sqrt(w.reduce((x, y) => x + (y - m) ** 2, 0) / w.length), 1.1);
+      up.push(X(i).toFixed(1) + ',' + Y(m + K * sd).toFixed(1)); lo.unshift(X(i).toFixed(1) + ',' + Y(m - K * sd).toFixed(1));
+    }
+    band.setAttribute('points', up.concat(lo).join(' '));
+    line.setAttribute('points', vals.map((v, i) => X(i).toFixed(1) + ',' + Y(v).toFixed(1)).join(' '));
+    fl.innerHTML = flags.map((f, i) => f ? '<circle class="sig-flag" r="4" cx="' + X(i).toFixed(1) + '" cy="' + Y(vals[i]).toFixed(1) + '"/>' : '').join('');
+    const n = flags.slice(-12).filter(Boolean).length;
+    if (n) stat.innerHTML = '<b>Flagged.</b> ' + n + ' sample' + (n > 1 ? 's' : '') + ' outside the expected range.';
+    else if (inject > 0) stat.textContent = 'Fault ramping in…';
+    else stat.textContent = 'Watching coolant temperature. Normal.';
+  }
+  draw();
+  let last = 0;
+  const loop = ts => { if (!paused && !document.hidden && ts - last > 140) { last = ts; step(); } requestAnimationFrame(loop); };
+  if (!reduce) requestAnimationFrame(loop);
+  document.getElementById('sigInject').addEventListener('click', () => { inject = 9; if (reduce) for (let i = 0; i < 12; i++) step(); });
+  const pb = document.getElementById('sigPause');
+  pb.addEventListener('click', () => { paused = !paused; pb.setAttribute('aria-pressed', paused); pb.textContent = paused ? 'Resume' : 'Pause'; if (reduce) step(); });
+  if (reduce) { pb.textContent = 'Step'; pb.addEventListener('click', step); }
+
+  /* Tool → project trace (every link below is taken from the project cards on this page) */
+  const projects = [
+    ['OEM sales dashboard', ['Python','Chart.js','HTML/CSS','Pandas']],
+    ['Customer-experience SOP portal', ['JavaScript','CSS']],
+    ['HR manual portal', ['JavaScript','Python']],
+    ['Showroom sales platform', ['React','Vite','Tailwind','TypeScript']],
+    ['Dealer KPI automation', ['Python','Pandas','Excel']],
+    ['Vehicle telemetry & ML', ['Python','XGBoost','TensorFlow','SHAP','CAN bus','OBD-II','Streamlit']],
+    ['Fleet tracking over MQTT', ['Python','MQTT','HiveMQ','Streamlit']],
+    ['Dealership audit ETL', ['Python','Pandas','Excel']],
+    ['Springer paper: predictive maintenance', ['XGBoost','SHAP','Python']],
+    ['Quantum coin flipping', ['Python','Qiskit','Streamlit']],
+    ['Aushadhi and PrepVault', ['Figma']],
+    ['Febno web apps', ['Angular','TypeScript','RxJS']]
+  ];
+  const tools = [...new Set(projects.flatMap(p => p[1]))].sort((a, b) => a.localeCompare(b));
+  const tw = document.getElementById('traceTools'), ul = document.getElementById('traceList'), hint = document.getElementById('traceHint');
+  const picked = new Set();
+  ul.innerHTML = projects.map(p => '<li data-t="' + p[1].join('|') + '"><span>' + p[0].replace(/&/g,'&amp;') + '</span><small>' + p[1].length + ' tools</small></li>').join('');
+  tw.innerHTML = tools.map(x => '<button type="button" aria-pressed="false">' + x + '</button>').join('');
+  tw.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const k = b.textContent; picked.has(k) ? picked.delete(k) : picked.add(k);
+    b.setAttribute('aria-pressed', picked.has(k));
+    let hits = 0;
+    ul.querySelectorAll('li').forEach(li => { const ts = li.dataset.t.split('|'), ok = [...picked].every(x => ts.includes(x)); li.classList.toggle('hit', picked.size > 0 && ok); hits += picked.size > 0 && ok; });
+    ul.classList.toggle('filtering', picked.size > 0);
+    hint.textContent = picked.size ? hits + ' of ' + projects.length + ' projects use ' + [...picked].join(' + ') + '.' : 'Choose one or more tools.';
+  });
+})();
+</script>
+<script>
+document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card,.fig');if(!c)return;const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true});
+</script>
+<script>
+(()=>{const m=document.querySelector('.marquee-in');if(!m)return;const k=[...m.children],h=k.length/2;if(Number.isInteger(h))k.slice(h).forEach(n=>n.remove())})();
 </script>
 </body>
 </html>
