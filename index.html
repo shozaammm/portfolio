@@ -2286,5 +2286,10 @@ document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.c
 <script>
 (()=>{const m=document.querySelector('.marquee-in');if(!m)return;const k=[...m.children],h=k.length/2;if(Number.isInteger(h))k.slice(h).forEach(n=>n.remove())})();
 </script>
+<script>
+/* Safari never fires lazy loading for images inside the sideways-moving (transformed) strips,
+   so once the page is loaded, fetch every remaining image in the background. */
+addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('img[loading="lazy"]').forEach(i=>{i.loading='eager'}),300));
+</script>
 </body>
 </html>
