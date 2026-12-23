@@ -938,8 +938,29 @@ html{scroll-behavior:smooth}
       <p class="hint rv" style="--d:1">Keep scrolling, or press →<br>Client names and figures blurred</p>
     </div>
     <div class="track" id="track">
+      <article class="card" style="--d:1;--c:var(--sun)">
+        <div class="meta"><span>01, Personal · AI search</span><span>2026</span></div>
+        <h3>Chassis Code</h3>
+        <p>Look up, compare and ask about 92 premium cars with India prices. Hybrid search (keywords + embeddings, merged with RRF) finds the right passage in the top 5 for 39 of 40 test questions, against 34 for keywords alone. The live site runs the search in the browser.</p>
+        <figure class="shot"><img src="assets/chassis_code.jpg" alt="Chassis Code answering a search for g63 with the closest line from its source" loading="lazy"><figcaption>Live: search "g63"</figcaption></figure>
+        <div class="foot"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">pgvector</span><span class="tag">Embeddings</span><a href="https://shozaammm.github.io/chassis-code/" target="_blank" rel="noopener">Open the live site</a></div>
+      </article>
+      <article class="card" style="--d:2;--c:var(--lime)">
+        <div class="meta"><span>02, Personal · Machine learning</span><span>2026</span></div>
+        <h3>Used car price predictor</h3>
+        <p>15,411 CarDekho listings; a no-ML baseline against ridge and gradient boosting. Giving the model each car's new ex-showroom price cut the error on car models it had never seen from 23.6% to 20.5% (premium cars, averaged over 5 splits).</p>
+        <div class="bignum"><b>13.1%</b><span>Average price error on cars it never saw in training (baseline 14.9%)</span></div>
+        <div class="foot"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Streamlit</span><a href="https://github.com/shozaammm/car-price-predictor" target="_blank" rel="noopener">See the code</a></div>
+      </article>
+      <article class="card" style="--d:3;--c:var(--leaf)">
+        <div class="meta"><span>03, Personal · Document AI</span><span>2026</span></div>
+        <h3>Car spec extractor</h3>
+        <p>Reads car pages and brochures into a clean spec sheet, and scores every field against an answer key on 77 premium cars. Hand-written rules get 77% of fields but only 7 of 71 prices; an LLM with structured output is next.</p>
+        <div class="bignum"><b>77 cars</b><span>Every field scored: right, wrong or missed</span></div>
+        <div class="foot"><span class="tag">Python</span><span class="tag">Pydantic</span><span class="tag">Evaluation</span><a href="https://github.com/shozaammm/car-spec-extractor" target="_blank" rel="noopener">See the code</a></div>
+      </article>
       <article class="card" style="--d:1;--c:var(--lime)">
-        <div class="meta"><span>01, Luxury OEM · India</span><span>2026</span></div>
+        <div class="meta"><span>04, Luxury OEM · India</span><span>2026</span></div>
         <h3>4th-level sales dashboard</h3>
         <p>Parts sales against target for eight months, down to the dealer and city. An India map, monthly bars and a written read-out of what the numbers mean. Built from two raw workbooks.</p>
         <figure class="shot shot-slider" id="salesSlider" aria-label="Sales dashboard slides">
@@ -967,14 +988,14 @@ html{scroll-behavior:smooth}
         <div class="foot"><span class="tag">HTML/CSS</span><span class="tag">Chart.js</span><span class="tag">Python</span></div>
       </article>
       <article class="card" style="--d:2;--c:var(--leaf)">
-        <div class="meta"><span>02, Automaker · India</span><span>2026</span></div>
+        <div class="meta"><span>05, Automaker · India</span><span>2026</span></div>
         <h3>Customer-experience SOP portal</h3>
         <p>Engineered an interactive single-page web portal for dealership customer-experience operations: live search, dynamic chapter routing, and responsive architecture.</p>
         <figure class="shot"><img src="assets/cx_portal.jpg" alt="Customer-experience portal home" loading="lazy"><figcaption>Client branding blurred</figcaption></figure>
         <div class="foot"><span class="tag">JavaScript</span><span class="tag">CSS architecture</span></div>
       </article>
       <article class="card" style="--d:3;--c:var(--sun)">
-        <div class="meta"><span>03, Automaker · India</span><span>2026</span></div>
+        <div class="meta"><span>06, Automaker · India</span><span>2026</span></div>
         <h3>HR operations manual</h3>
         <p>Eleven chapters of dealer HR policy, turned into a portal people actually open. A script checks it against the source Word manual so the two never drift.</p>
         <figure class="shot shot-slider" id="hrSlider" aria-label="HR operations manual portal slides">
@@ -1007,21 +1028,21 @@ html{scroll-behavior:smooth}
         <div class="foot"><span class="tag">JavaScript</span><span class="tag">Python parity check</span></div>
       </article>
       <article class="card moss" style="--d:4;--c:var(--moss)">
-        <div class="meta"><span>04, Two-wheeler OEM</span><span>2026</span></div>
+        <div class="meta"><span>07, Two-wheeler OEM</span><span>2026</span></div>
         <h3>Showroom sales platform</h3>
         <p>A gated React application built for showroom staff across twelve structured workflow stages, with state management from first impression to delivery.</p>
         <figure class="shot"><img src="assets/showroom_platform.jpg" alt="Showroom sales platform home" loading="lazy"><figcaption>Client branding blurred</figcaption></figure>
         <div class="foot"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind</span></div>
       </article>
       <article class="card" style="--d:5;--c:var(--lime)">
-        <div class="meta"><span>05, Global OEM · India</span><span>2025–26</span></div>
+        <div class="meta"><span>08, Global OEM · India</span><span>2025–26</span></div>
         <h3>Dealer KPI automation</h3>
         <p>Replaced manual entry for a dealer performance programme. Python reads each dealer's sheets and builds the tracker and analysis reports.</p>
         <div class="bignum"><b>Weeks<br><span style="font-family:var(--body);font-weight:500">↓</span><br>days</b><span>Monthly reporting turnaround</span></div>
         <div class="foot"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Excel</span></div>
       </article>
       <article class="card" style="--d:6;--c:var(--leaf)">
-        <div class="meta"><span>06, Research build</span><span>2025–26</span></div>
+        <div class="meta"><span>09, Research build</span><span>2025–26</span></div>
         <h3>Predictive vehicle telemetry</h3>
         <p>A vehicle telemetry &amp; predictive maintenance platform reading simulated CAN-bus &amp; OBD-II signals. Monitors real-time subsystem envelopes, detects anomalies, and forecasts component failure.</p>
         <figure class="shot shot-slider" id="predSlider" aria-label="SpeedX Telemetry and Predictive Maintenance slides">
@@ -1059,21 +1080,21 @@ html{scroll-behavior:smooth}
         <div class="foot"><span class="tag">CAN-bus</span><span class="tag">OBD-II</span><span class="tag">TensorFlow / XGBoost</span><span class="tag">Streamlit</span></div>
       </article>
       <article class="card moss" style="--d:7;--c:var(--moss)">
-        <div class="meta"><span>07, Fleet IoT</span><span>2025</span></div>
+        <div class="meta"><span>10, Fleet IoT</span><span>2025</span></div>
         <h3>Fleet tracking over MQTT</h3>
         <p>Simulated vehicles publish telemetry through a HiveMQ broker, using a standardized JSON schema and topic hierarchy for mixed fleets. Positions render onto a live map interface.</p>
         <figure class="shot"><img src="assets/mqtt_dashboard.png" alt="Fleet tracking MQTT live vehicle telemetry map dashboard" loading="lazy"></figure>
         <div class="foot"><span class="tag">HiveMQ</span><span class="tag">MQTT</span><span class="tag">Streamlit</span><span class="tag">Python</span></div>
       </article>
       <article class="card" style="--d:8;--c:var(--lime)">
-        <div class="meta"><span>08, European OEM · global</span><span>2025–26</span></div>
+        <div class="meta"><span>11, European OEM · global</span><span>2025–26</span></div>
         <h3>Dealership audit ETL</h3>
         <p>Automated Excel connection and ETL data pipelines to streamline cross-border dealership compliance auditing across India, Japan, Australia, and Panama, replacing manual spreadsheet consolidation.</p>
         <div class="bignum"><b>100+</b><span>Global dealership QC audits automated</span></div>
         <div class="foot"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">ETL Pipeline</span><span class="tag">Audit QA</span></div>
       </article>
       <article class="card" style="--d:9;--c:var(--leaf)">
-        <div class="meta"><span>09, Healthcare UI</span><span>2025</span></div>
+        <div class="meta"><span>12, Healthcare UI</span><span>2025</span></div>
         <h3>Aushadhi Health App</h3>
         <p>Mobile application design prioritizing accessibility and patient-first care: multivariable medical history, emergency health alerts, real-time doctor appointments, and patient management workflows.</p>
         <figure class="shot shot-slider" id="aushadhiSlider" aria-label="Aushadhi Healthcare App slides" style="background:#0e131f;min-height:380px;">
@@ -1111,7 +1132,7 @@ html{scroll-behavior:smooth}
         <div class="foot"><span class="tag">Figma</span><span class="tag">Mobile UI/UX</span><span class="tag">Healthcare Accessibility</span><span class="tag">Design Tokens</span></div>
       </article>
       <article class="card" style="--d:10;--c:var(--sun)">
-        <div class="meta"><span>10, UI Systems</span><span>2025</span></div>
+        <div class="meta"><span>13, UI Systems</span><span>2025</span></div>
         <h3>PrepVault quiz UI</h3>
         <p>High-fidelity quiz and examination preparation mobile application prototype designed in Figma, featuring dark theme tokens, progress tracking, and cognitive load optimization.</p>
         <figure class="shot" onclick="openLightbox('assets/prepvault_ui.png', 'PrepVault App UI Design Architecture')" title="Click to enlarge" style="cursor:pointer;"><img src="assets/prepvault_ui.png" alt="PrepVault UI design architecture" loading="lazy"></figure>
@@ -2227,6 +2248,9 @@ html{scroll-behavior:smooth}
 
   /* Tool → project trace (every link below is taken from the project cards on this page) */
   const projects = [
+    ['Chassis Code: car search', ['Python','FastAPI','PostgreSQL','pgvector','Embeddings','JavaScript']],
+    ['Used car price predictor', ['Python','Pandas','scikit-learn','Streamlit']],
+    ['Car spec extractor', ['Python','Pydantic']],
     ['OEM sales dashboard', ['Python','Chart.js','HTML/CSS','Pandas']],
     ['Customer-experience SOP portal', ['JavaScript','CSS']],
     ['HR manual portal', ['JavaScript','Python']],
