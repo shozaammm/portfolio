@@ -819,6 +819,20 @@ html{scroll-behavior:smooth}
 .race{margin-top:clamp(16px,3vh,32px)}
 #tools .trace-wrap{margin-top:clamp(12px,2vh,24px)}
 #tools .trace-list{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.card{cursor:pointer}
+.more{align-self:flex-start;font:600 13px var(--body);background:none;border:0;border-bottom:1.5px solid;color:inherit;cursor:pointer;padding:0 0 2px;margin-top:8px}
+#pd{width:min(960px,94vw);max-height:90vh;margin:auto;padding:0;border:1.5px solid var(--ink);border-radius:18px;background:var(--paper);color:var(--ink);overflow:auto}
+#pd::backdrop{background:rgba(30,41,59,.7)}
+.pd-in{padding:clamp(18px,3vw,32px)}
+#pd h3{font:400 clamp(30px,4vw,52px)/1 var(--display);text-transform:uppercase;padding-right:60px}
+#pd h4{font:600 16px var(--body);margin:18px 0 6px}
+#pd p,#pd li{font:400 15px/1.55 var(--body)} #pd ul{padding-left:20px}
+.pd-x{position:sticky;top:12px;float:right;margin:12px 12px 0 0;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--ink);background:var(--paper);font-size:20px;cursor:pointer;z-index:2}
+.pd-big{width:100%;max-height:56vh;object-fit:contain;background:var(--ink);border-radius:12px;margin-top:16px;display:block}
+.pd-thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px}
+.pd-thumbs button{border:2px solid transparent;border-radius:8px;padding:0;background:none;cursor:pointer;flex:none}
+.pd-thumbs button[aria-current=true]{border-color:var(--ink)}
+.pd-thumbs img{display:block;width:104px;height:66px;object-fit:cover;border-radius:6px}
 </style>
 </head>
 <body>
@@ -964,8 +978,8 @@ html{scroll-behavior:smooth}
         <div class="meta"><span>02, Personal · Machine learning</span><span>2026</span></div>
         <h3>Used car price predictor</h3>
         <p>15,411 CarDekho listings; a no-ML baseline against ridge and gradient boosting. Giving the model each car's new ex-showroom price cut the error on car models it had never seen from 23.6% to 20.5% (premium cars, averaged over 5 splits).</p>
-        <div class="bignum"><b>13.1%</b><span>Average price error on listings held back from training (baseline 14.9%). On car models it had never seen: 21.3%</span></div>
-        <div class="foot"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Streamlit</span><a href="https://github.com/shozaammm/car-price-predictor" target="_blank" rel="noopener">See the code</a></div>
+        <figure class="shot"><img src="assets/price_app.jpg" alt="Used car price app showing an estimate, its range and the car" loading="lazy"><figcaption>13.1% average error on held-back listings; 21.3% on unseen models</figcaption></figure>
+        <div class="foot"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">FastAPI</span><a href="https://github.com/shozaammm/car-price-predictor" target="_blank" rel="noopener">See the code</a></div>
       </article>
       <article class="card" style="--d:3;--c:var(--leaf)">
         <div class="meta"><span>03, Personal · AI tool</span><span>2026</span></div>
@@ -1046,14 +1060,14 @@ html{scroll-behavior:smooth}
         <div class="meta"><span>07, Automaker · India</span><span>2026</span></div>
         <h3>Service SOP portal</h3>
         <p>22 chapters of dealer service procedures as one web portal: flowcharts you can click step by step, an animated process pathway and an audio walkthrough. Scripts check the pages against the source Word files.</p>
-        <figure class="shot"><img src="assets/work_service_sop.jpg" alt="Service procedure portal home with all text replaced" loading="lazy"><figcaption>Real layout; all text and figures replaced</figcaption></figure>
+        <figure class="shot"><img src="assets/work_service_sop.jpg" alt="Service procedure portal home" loading="lazy"><figcaption>Front screen; client name hidden</figcaption></figure>
         <div class="foot"><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">HTML/CSS</span></div>
       </article>
       <article class="card" style="--d:4;--c:var(--lime)">
         <div class="meta"><span>08, MSX International · India</span><span>2026</span></div>
         <h3>Market intelligence app</h3>
         <p>A news and sales dashboard for India's car market. Every figure carries its status and source, and sample data is labelled as sample.</p>
-        <figure class="shot"><img src="assets/work_intel.jpg" alt="Market intelligence app home with all text replaced" loading="lazy"><figcaption>Real layout; all text, figures and logos replaced</figcaption></figure>
+        <figure class="shot"><img src="assets/work_intel.jpg" alt="Market intelligence app home" loading="lazy"><figcaption>Front screen; names hidden</figcaption></figure>
         <div class="foot"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
       </article>
       <article class="card moss" style="--d:4;--c:var(--moss)">
@@ -2339,6 +2353,43 @@ document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.c
 /* Safari never fires lazy loading for images inside the sideways-moving (transformed) strips,
    so once the page is loaded, fetch every remaining image in the background. */
 addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('img[loading="lazy"]').forEach(i=>{i.loading='eager'}),300));
+</script>
+<dialog id="pd" aria-labelledby="pdTitle"><button class="pd-x" type="button" aria-label="Close">×</button><div class="pd-in" id="pdBody"></div></dialog>
+<script>
+/* click a project: what it is, how it was built, and its pictures */
+(() => {
+  const EXTRA = {"Chassis Code": {"how": ["Collected 92 car articles and India prices, and cut them into passages labelled by car and generation.", "Search combines keywords (BM25) with meaning (embeddings) and merges the two rankings.", "Scored on 40 test questions: 39 with both, 34 with keywords alone.", "Built with Claude Code."], "pics": ["assets/p/cc-1.jpg", "assets/p/cc-3.jpg"]}, "Used car price predictor": {"how": ["15,411 used-car listings from CarDekho.", "Compared a no-ML baseline, ridge regression and gradient boosting.", "Tested a second way, on car models held out completely, where the error is higher.", "FastAPI and a hand-written front end. Built with Claude Code."], "pics": ["assets/p/price-1.jpg", "assets/p/price-2.jpg"]}, "Job Fit": {"how": ["Text-pattern rules find the skills and split must-haves from bonuses.", "Measured on 5 real job posts fetched after the skill list was written.", "The same rules run in Python and in the browser; a test checks they agree.", "Built with Claude Code."], "pics": ["assets/p/jf-1.jpg", "assets/p/jf-2.jpg", "assets/p/jf-3.jpg"]}, "Service SOP portal": {"how": ["Python scripts read the Word manuals and build the web pages.", "Flowcharts are redrawn as clickable steps.", "A check script compares the pages with the Word source.", "Built with Claude Code."], "pics": ["assets/p/sop-1.jpg", "assets/p/sop-2.jpg"]}, "Market intelligence app": {"how": ["Next.js and React with TypeScript.", "Every figure carries a status, a source and a date.", "Sample data is labelled as sample.", "Built with Claude Code."], "pics": ["assets/p/intel-1.jpg", "assets/p/intel-2.jpg"]}};
+  const box = document.getElementById('pd'), body = document.getElementById('pdBody');
+  const make = (tag, props, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids.filter(Boolean)); return n; };
+  function open(card) {
+    const title = card.querySelector('h3').textContent.trim(), x = EXTRA[title] || {};
+    const pics = [...new Set([...[...card.querySelectorAll('img')].map(i => i.getAttribute('src')), ...(x.pics || [])])];
+    const tags = [...card.querySelectorAll('.tag')].map(t => t.textContent);
+    const parts = [make('h3', { id: 'pdTitle', textContent: title })];
+    if (pics.length) {
+      const big = make('img', { className: 'pd-big', alt: title });
+      const thumbs = pics.map((src, n) => make('button', { type: 'button', ariaLabel: 'Picture ' + (n + 1), onclick: () => show(n) }, make('img', { src, alt: '' })));
+      const show = n => { big.src = pics[n]; thumbs.forEach((t, k) => t.setAttribute('aria-current', k === n)); };
+      parts.push(big); if (pics.length > 1) parts.push(make('div', { className: 'pd-thumbs' }, ...thumbs));
+      show(0);
+    }
+    parts.push(make('h4', { textContent: 'What it is' }), ...[...card.querySelectorAll('p')].map(p => make('p', { textContent: p.textContent })));
+    const big = card.querySelector('.bignum'); if (big) parts.push(make('p', { textContent: big.innerText.replace(/\s+/g, ' ') }));
+    if (x.how) parts.push(make('h4', { textContent: 'How I built it' }), make('ul', {}, ...x.how.map(t => make('li', { textContent: t }))));
+    if (tags.length) parts.push(make('h4', { textContent: 'Tools' }), make('p', { textContent: tags.join(', ') }));
+    const links = [...card.querySelectorAll('.foot a')].map(a => { const c = a.cloneNode(true); c.style.marginRight = '18px'; return c; });
+    if (links.length) parts.push(make('p', {}, ...links));
+    body.replaceChildren(...parts);
+    box.showModal(); box.scrollTop = 0;
+  }
+  document.querySelectorAll('#track .card').forEach(card => {
+    card.querySelector('.foot')?.before(make('button', { type: 'button', className: 'more', textContent: 'Details and pictures' }));
+    card.addEventListener('click', e => {
+      if (e.target.closest('.more') || !e.target.closest('a,button,figure')) open(card);
+    });
+  });
+  box.addEventListener('click', e => { if (e.target === box || e.target.closest('.pd-x')) box.close(); });
+})();
 </script>
 </body>
 </html>
