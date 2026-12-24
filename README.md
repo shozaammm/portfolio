@@ -14,7 +14,6 @@ Personal engineering portfolio showcasing full-stack systems, OEM automotive sol
 - **OEM Client Portals & Enterprise Systems:**
   - Customer-experience SOP web portal (Indian automaker)
   - Showroom sales process platform (two-wheeler OEM)
-  - Cross-border dealership compliance ETL automation (European OEM)
   - Fleet Telemetry Map Dashboard over HiveMQ & MQTT
 - **Mobile & UI Systems:**
   - Aushadhi Health App (Patient management, real-time emergency triage, health records UI)
