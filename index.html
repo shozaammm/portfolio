@@ -813,6 +813,8 @@ html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--lime);color:var(--ink);padding:10px 14px;border-radius:99px;border:1.5px solid var(--ink);font:600 13px var(--body);text-decoration:none;transition:top .2s}
 .skip:focus{top:12px}
+/* no forced full height between sections */
+@media(min-width:1px){.slide:not(#hero):not(.work):not(#contact){min-height:0!important}}
 </style>
 </head>
 <body>
@@ -1040,43 +1042,29 @@ html{scroll-behavior:smooth}
         <figure class="shot"><img src="assets/work_service_sop.jpg" alt="Service procedure portal home with all text replaced" loading="lazy"><figcaption>Real layout; all text and figures replaced</figcaption></figure>
         <div class="foot"><span class="tag">JavaScript</span><span class="tag">Python</span><span class="tag">HTML/CSS</span></div>
       </article>
-      <article class="card" style="--d:4;--c:var(--sun)">
-        <div class="meta"><span>08, Luxury OEM · India</span><span>2026</span></div>
-        <h3>Aftermarket price benchmark</h3>
-        <p>1,300+ part prices gathered from 30+ supplier lists and photos, matched to the parts the client asked about. Every price can be traced back to its source file, sheet and cell.</p>
-        <figure class="shot"><img src="assets/work_benchmark.jpg" alt="Price benchmark sheet with all text and prices replaced" loading="lazy"><figcaption>Real layout; all text and figures replaced</figcaption></figure>
-        <div class="foot"><span class="tag">Python</span><span class="tag">Excel</span></div>
-      </article>
-      <article class="card moss" style="--d:4;--c:var(--moss)">
-        <div class="meta"><span>09, Luxury OEM · India</span><span>2026</span></div>
-        <h3>Field visit planner</h3>
-        <p>Turns billing history for thousands of independent workshops into a visit plan: which are active, which have gone quiet, who should visit, and whether billing followed the visit.</p>
-        <figure class="shot"><img src="assets/work_visit.jpg" alt="Visit planner sheet with all names and figures replaced" loading="lazy"><figcaption>Real layout; all text and figures replaced</figcaption></figure>
-        <div class="foot"><span class="tag">Python</span><span class="tag">Excel</span></div>
-      </article>
       <article class="card" style="--d:4;--c:var(--lime)">
-        <div class="meta"><span>10, MSX International · India</span><span>2026</span></div>
+        <div class="meta"><span>08, MSX International · India</span><span>2026</span></div>
         <h3>Market intelligence app</h3>
         <p>A news and sales dashboard for India's car market. Every figure carries its status and source, and sample data is labelled as sample.</p>
         <figure class="shot"><img src="assets/work_intel.jpg" alt="Market intelligence app home with all text replaced" loading="lazy"><figcaption>Real layout; all text, figures and logos replaced</figcaption></figure>
         <div class="foot"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span></div>
       </article>
       <article class="card moss" style="--d:4;--c:var(--moss)">
-        <div class="meta"><span>11, Two-wheeler OEM</span><span>2026</span></div>
+        <div class="meta"><span>09, Two-wheeler OEM</span><span>2026</span></div>
         <h3>Showroom sales platform</h3>
         <p>A gated React application built for showroom staff across twelve structured workflow stages, with state management from first impression to delivery.</p>
         <figure class="shot"><img src="assets/showroom_platform.jpg" alt="Showroom sales platform home" loading="lazy"><figcaption>Client branding blurred</figcaption></figure>
         <div class="foot"><span class="tag">React</span><span class="tag">Vite</span><span class="tag">Tailwind</span></div>
       </article>
       <article class="card" style="--d:5;--c:var(--lime)">
-        <div class="meta"><span>12, Global OEM · India</span><span>2025–26</span></div>
+        <div class="meta"><span>10, Global OEM · India</span><span>2025–26</span></div>
         <h3>Dealer KPI automation</h3>
         <p>Replaced manual entry for a dealer performance programme. Python reads each dealer's sheets and builds the tracker and analysis reports.</p>
         <div class="bignum"><b>Weeks<br><span style="font-family:var(--body);font-weight:500">↓</span><br>days</b><span>Monthly reporting turnaround</span></div>
         <div class="foot"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Excel</span></div>
       </article>
       <article class="card" style="--d:6;--c:var(--leaf)">
-        <div class="meta"><span>13, Research build</span><span>2025–26</span></div>
+        <div class="meta"><span>11, Research build</span><span>2025–26</span></div>
         <h3>Predictive vehicle telemetry</h3>
         <p>A vehicle telemetry &amp; predictive maintenance platform reading simulated CAN-bus &amp; OBD-II signals. Monitors real-time subsystem envelopes, detects anomalies, and forecasts component failure.</p>
         <figure class="shot shot-slider" id="predSlider" aria-label="SpeedX Telemetry and Predictive Maintenance slides">
@@ -1114,21 +1102,21 @@ html{scroll-behavior:smooth}
         <div class="foot"><span class="tag">CAN-bus</span><span class="tag">OBD-II</span><span class="tag">TensorFlow / XGBoost</span><span class="tag">Streamlit</span></div>
       </article>
       <article class="card moss" style="--d:7;--c:var(--moss)">
-        <div class="meta"><span>14, Fleet IoT</span><span>2025</span></div>
+        <div class="meta"><span>12, Fleet IoT</span><span>2025</span></div>
         <h3>Fleet tracking over MQTT</h3>
         <p>Simulated vehicles publish telemetry through a HiveMQ broker, using a standardized JSON schema and topic hierarchy for mixed fleets. Positions render onto a live map interface.</p>
         <figure class="shot"><img src="assets/mqtt_dashboard.png" alt="Fleet tracking MQTT live vehicle telemetry map dashboard" loading="lazy"></figure>
         <div class="foot"><span class="tag">HiveMQ</span><span class="tag">MQTT</span><span class="tag">Streamlit</span><span class="tag">Python</span></div>
       </article>
       <article class="card" style="--d:8;--c:var(--lime)">
-        <div class="meta"><span>15, European OEM · global</span><span>2025–26</span></div>
+        <div class="meta"><span>13, European OEM · global</span><span>2025–26</span></div>
         <h3>Dealership audit ETL</h3>
         <p>Automated Excel connection and ETL data pipelines to streamline cross-border dealership compliance auditing across India, Japan, Australia, and Panama, replacing manual spreadsheet consolidation.</p>
         <div class="bignum"><b>100+</b><span>Global dealership QC audits automated</span></div>
         <div class="foot"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">ETL Pipeline</span><span class="tag">Audit QA</span></div>
       </article>
       <article class="card" style="--d:9;--c:var(--leaf)">
-        <div class="meta"><span>16, Healthcare UI</span><span>2025</span></div>
+        <div class="meta"><span>14, Healthcare UI</span><span>2025</span></div>
         <h3>Aushadhi Health App</h3>
         <p>Mobile application design prioritizing accessibility and patient-first care: multivariable medical history, emergency health alerts, real-time doctor appointments, and patient management workflows.</p>
         <figure class="shot shot-slider" id="aushadhiSlider" aria-label="Aushadhi Healthcare App slides" style="background:#0e131f;min-height:380px;">
@@ -1166,7 +1154,7 @@ html{scroll-behavior:smooth}
         <div class="foot"><span class="tag">Figma</span><span class="tag">Mobile UI/UX</span><span class="tag">Healthcare Accessibility</span><span class="tag">Design Tokens</span></div>
       </article>
       <article class="card" style="--d:10;--c:var(--sun)">
-        <div class="meta"><span>17, UI Systems</span><span>2025</span></div>
+        <div class="meta"><span>15, UI Systems</span><span>2025</span></div>
         <h3>PrepVault quiz UI</h3>
         <p>High-fidelity quiz and examination preparation mobile application prototype designed in Figma, featuring dark theme tokens, progress tracking, and cognitive load optimization.</p>
         <figure class="shot" onclick="openLightbox('assets/prepvault_ui.png', 'PrepVault App UI Design Architecture')" title="Click to enlarge" style="cursor:pointer;"><img src="assets/prepvault_ui.png" alt="PrepVault UI design architecture" loading="lazy"></figure>
@@ -2307,8 +2295,6 @@ html{scroll-behavior:smooth}
     ['Customer-experience SOP portal', ['JavaScript','CSS']],
     ['HR manual portal', ['JavaScript','Python']],
     ['Service SOP portal', ['JavaScript','Python','HTML/CSS']],
-    ['Aftermarket price benchmark', ['Python','Excel']],
-    ['Field visit planner', ['Python','Excel']],
     ['Market intelligence app', ['Next.js','React','TypeScript']],
     ['Showroom sales platform', ['React','Vite','Tailwind','TypeScript']],
     ['Dealer KPI automation', ['Python','Pandas','Excel']],
