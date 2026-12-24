@@ -762,33 +762,24 @@ a{color:inherit}
 .fig svg{width:100%;height:auto;display:block}
 .fig-stat{font:500 13px/1.4 var(--mono);color:var(--paper);margin-left:auto;min-height:1.4em}
 .fig-stat b{color:var(--lime)}
-.ask{color:var(--paper)}
-.ask-form{display:flex;gap:8px}
-.ask-form input{flex:1;min-width:0;font:500 15px var(--body);padding:12px 16px;border-radius:99px;border:1.5px solid var(--lime);background:transparent;color:var(--paper)}
-.ask-form input::placeholder{color:#8f97a8}
-.ask .ask-form .pill{background:var(--lime);border-color:var(--lime);color:var(--ink)}
-.ask-egs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
-.ask-egs button{font:500 11px/1.3 var(--mono);color:var(--paper);background:rgba(247,244,238,.08);border:0;border-radius:99px;padding:8px 11px;cursor:pointer}
-.ask-egs button:hover{background:rgba(196,181,244,.28)}
-.ask-mode{border:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}
-.ask-mode legend{float:left;font:500 12px var(--mono);color:#aab1c0;margin-right:8px;padding:8px 0}
-.ask-mode label{position:relative;cursor:pointer}
-.ask-mode input{position:absolute;opacity:0}
-.ask-mode span{display:block;font:600 13px var(--body);padding:7px 13px;border-radius:99px;border:1px solid rgba(247,244,238,.3);transition:background .2s,color .2s}
-.ask-mode input:checked+span{background:var(--paper);color:var(--ink);border-color:var(--paper)}
-.ask-mode input:focus-visible+span{outline:2px solid var(--lime);outline-offset:2px}
-.ask-stat{font:500 12px/1.5 var(--mono);color:#aab1c0;margin:6px 0 10px}
-.ask-line{border-left:3px solid var(--sun);padding-left:12px;margin:0 0 12px}
-.ask-line p{font:500 15px/1.45 var(--body)}
-.ask .ask-line a{font:500 11px var(--mono);color:var(--sun)}
-.ask-list{list-style:none;display:grid;gap:7px}
-.ask-list li{background:rgba(247,244,238,.07);border-radius:10px;padding:10px 12px}
-.ask-list b{display:block;font:600 13px/1.3 var(--body)}
-.ask-list p{font:400 12.5px/1.45 var(--body);color:#c3c9d6;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:3px 0 7px}
-.ask-ranks{display:flex;gap:6px}
-.ask-ranks span{font:500 10.5px var(--mono);color:#aab1c0;border:1px solid rgba(247,244,238,.2);border-radius:99px;padding:3px 8px}
-.ask-ranks span.hi{background:var(--lime);border-color:var(--lime);color:var(--ink)}
-.ask figcaption a{color:var(--lime)}
+.race{color:var(--paper);--car:clamp(96px,11vw,150px)}
+.lights{display:flex;justify-content:center;gap:10px;padding:4px 0 12px}
+.lights i{width:22px;height:22px;border-radius:50%;background:#384355;box-shadow:inset 0 2px 4px rgba(0,0,0,.4)}
+.lights i.on{background:#ff3b30;box-shadow:0 0 14px #ff3b30}
+.lane{margin-bottom:12px}
+.lane select{width:100%;font:600 15px var(--body);color:var(--paper);background:transparent;border:1.5px solid rgba(247,244,238,.3);border-radius:10px;padding:8px 10px;cursor:pointer}
+.lane select option{color:var(--ink);background:var(--paper)}
+.road{position:relative;height:calc(var(--car) * .66 + 12px);margin-top:6px;border-radius:10px;background:linear-gradient(90deg,rgba(247,244,238,.28) 60%,transparent 0) 0 100%/28px 2px repeat-x,#151e2e;overflow:hidden}
+.road::after{content:"";position:absolute;right:0;top:0;bottom:0;width:10px;background:repeating-conic-gradient(var(--paper) 0 25%,#151e2e 0 50%) 0 0/10px 10px}
+.road img{position:absolute;left:0;top:6px;width:var(--car);height:calc(var(--car) * .66);object-fit:cover;border-radius:8px;z-index:1}
+.road b{position:absolute;right:18px;bottom:8px;z-index:2;font:500 15px var(--mono);background:rgba(21,30,46,.85);padding:2px 7px;border-radius:6px}
+.road b:empty{display:none}
+.road.won b{background:var(--lime);color:var(--ink)}
+.lane p{font:500 12px var(--mono);color:#aab1c0;margin-top:5px}
+.race-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:14px}
+.race .race-ctl .pill{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.race .race-ctl .pill:disabled{opacity:.5;cursor:default}
+.race-ctl p{flex:1 1 220px;font:600 16px/1.35 var(--body)}
 .trace-wrap h3{font:400 clamp(22px,2.2vw,30px)/1 var(--display);text-transform:uppercase;margin-bottom:10px}
 .trace-tools{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 14px}
 .trace-tools button{font:500 11px/1 var(--mono);padding:7px 9px;border-radius:99px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,transform .2s var(--ease)}
@@ -833,7 +824,7 @@ html{scroll-behavior:smooth}
   <nav class="nav" aria-label="Sections">
     <a href="#stack">Stack</a>
     <a href="#numbers">Impact</a>
-    <a href="#lab">Try it</a>
+    <a href="#lab">Race</a>
     <a href="#work">Work</a>
     <a href="#research">Research</a>
     <a href="#record">Record</a>
@@ -924,31 +915,17 @@ html{scroll-behavior:smooth}
 </section>
 
 
-<!-- 4b · TRY IT -->
-<section class="slide" id="lab" data-title="Try it">
-  <div class="kicker rv"><span>My search engine, running on your device</span><span>2,960 passages about 92 cars</span></div>
-  <h2 class="h2 rv" style="--d:1">Ask it about a car</h2>
+<!-- 4b · DRAG RACE -->
+<section class="slide" id="lab" data-title="Drag race">
+  <div class="kicker rv"><span>Real cars from the database behind my car search</span><span>0 to 100 km/h as listed by Autocar India</span></div>
+  <h2 class="h2 rv" style="--d:1">Pick two. Lights out.</h2>
   <div class="lab-grid">
-    <figure class="fig ask rv" style="--d:2">
-      <form id="askForm" class="ask-form">
-        <input id="askInput" type="search" maxlength="120" placeholder="Why was the M3 CSL so light?" aria-label="Ask a question about a car">
-        <button class="pill" type="submit">Search</button>
-      </form>
-      <div class="ask-egs" id="askEgs">
-        <button type="button">Why was the M3 CSL so light?</button>
-        <button type="button">Does the Porsche Taycan charge fast?</button>
-        <button type="button">How fast is the 911 GT3?</button>
-      </div>
-      <fieldset class="ask-mode">
-        <legend>Rank the results by</legend>
-        <label><input type="radio" name="askMode" value="keyword"><span>Keywords</span></label>
-        <label><input type="radio" name="askMode" value="meaning"><span>Meaning</span></label>
-        <label><input type="radio" name="askMode" value="both" checked><span>Both, combined</span></label>
-      </fieldset>
-      <p class="ask-stat" id="askStat" aria-live="polite">Pick a question above, or type your own.</p>
-      <blockquote class="ask-line" id="askLine" hidden><p></p><a target="_blank" rel="noopener">Source</a></blockquote>
-      <ol class="ask-list" id="askList"></ol>
-      <figcaption>This is the retrieval step of a RAG system. On my 40 test questions the right passage was in the top 5 for 34 by keywords, 33 by meaning and 39 with both. <a href="https://shozaammm.github.io/chassis-code/" target="_blank" rel="noopener">Open the full site</a></figcaption>
+    <figure class="fig race rv" style="--d:2">
+      <div class="lights" id="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="lane"><select id="carA" aria-label="First car"></select><div class="road"><img id="imgA" alt=""><b id="timeA"></b></div><p id="factA"></p></div>
+      <div class="lane"><select id="carB" aria-label="Second car"></select><div class="road"><img id="imgB" alt=""><b id="timeB"></b></div><p id="factB"></p></div>
+      <div class="race-ctl"><button class="pill" id="raceGo" type="button" disabled>Start the race</button><p id="raceSay" aria-live="polite">Loading the cars…</p></div>
+      <figcaption>Each car reaches the line in its listed time; how it speeds up on the way is drawn, not measured. Variants of a model differ, and some hybrids list engine power only. <span id="raceCredit"></span></figcaption>
     </figure>
     <div class="trace-wrap rv" style="--d:3">
       <h3>Pick a tool, see where I used it</h3>
@@ -2253,64 +2230,72 @@ html{scroll-behavior:smooth}
   const tick = () => { if (ist) ist.textContent = new Date().toLocaleTimeString('en-GB',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit'}) + ' IST'; };
   tick(); setInterval(tick, 20000);
 
-  /* Ask my car search: the Chassis Code worker (same site), running on this page */
+  /* Drag race: two cars from the Chassis Code database (same site), timed by their listed 0 to 100 */
   (() => {
-    const $ = id => document.getElementById(id), form = $('askForm');
-    if (!form) return;
-    const input = $('askInput'), list = $('askList'), stat = $('askStat'), quote = $('askLine');
-    const still = matchMedia('(prefers-reduced-motion: reduce)');
-    let worker, id = 0, data = null, failed = false, mode = 'both';
-    const make = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
-    const keyOf = r => r.car + r.generation + r.section + r.text.slice(0, 80);
-    const rankChip = (name, n) => make('span', n && n <= 5 ? 'hi' : '', name + (n ? ' #' + n : ': missed'));
+    const $ = id => document.getElementById(id), go = $('raceGo'), say = $('raceSay');
+    if (!go) return;
+    const BASE = '../chassis-code/', still = matchMedia('(prefers-reduced-motion: reduce)');
+    let cars = [], credits = {}, run = 0;
+    const picked = s => cars[$('car' + s).value];
+    const money = lakh => lakh >= 100 ? '₹' + +(lakh / 100).toFixed(2) + ' crore' : '₹' + +lakh.toFixed(1) + ' lakh';
 
-    function draw() {
-      if (!data) return;
-      let rows = data.onTopic ? data.results.slice() : [];
-      if (mode !== 'both') rows = rows.filter(r => r[mode + '_rank']).sort((a, b) => a[mode + '_rank'] - b[mode + '_rank']);
-      const before = new Map([...list.children].map(li => [li.dataset.k, li.getBoundingClientRect().top]));
-      list.replaceChildren(...rows.slice(0, 5).map(r => {
-        const li = make('li'); li.dataset.k = keyOf(r);
-        const ranks = make('div', 'ask-ranks');
-        ranks.append(rankChip('keyword', r.keyword_rank), rankChip('meaning', data.complete ? r.meaning_rank : null));
-        if (!data.complete) ranks.lastChild.textContent = 'meaning: loading';
-        li.append(make('b', '', [r.car, r.generation, r.section].filter(Boolean).join(' · ')), make('p', '', r.text.replace(/\s+/g, ' ').slice(0, 180)), ranks);
-        return li;
-      }));
-      if (!still.matches) [...list.children].forEach(li => {
-        const was = before.get(li.dataset.k), now = li.getBoundingClientRect().top;
-        li.animate(was === undefined ? [{ opacity: 0 }, { opacity: 1 }] : [{ transform: 'translateY(' + (was - now) + 'px)' }, { transform: 'none' }],
-          { duration: 450, easing: 'cubic-bezier(.2,.8,.2,1)' });
-      });
-      if (!data.onTopic) stat.textContent = "That doesn't look like a question about these cars, so it won't guess.";
-      else if (failed) stat.textContent = "Meaning search couldn't load here, so these are keyword results.";
-      else if (!data.complete) stat.textContent = mode === 'meaning' ? 'Meaning search is still downloading (34 MB, first time only).' : 'Keyword results. Downloading the meaning model (34 MB, first time only)…';
-      else stat.textContent = 'Searched on your device in ' + data.ms + ' ms. #1 means first place in that ranking.';
-      const hit = data.onTopic && data.line && data.results[data.line.place];
-      quote.hidden = !hit;
-      if (hit) { quote.firstElementChild.textContent = '“' + data.line.line + '”'; quote.lastElementChild.href = hit.url; quote.lastElementChild.textContent = 'Closest line, from the ' + hit.car + ' source'; }
-    }
-
-    function ask(question) {
-      question = question.trim();
-      if (!question) return;
-      input.value = question; failed = false; data = null; quote.hidden = true; list.replaceChildren();
-      stat.textContent = 'Searching…';
-      if (!worker) {
-        worker = new Worker('../chassis-code/worker.js?v=4', { type: 'module' });
-        worker.onmessage = ({ data: m }) => {
-          if (m.id !== id) return;
-          if (m.error) { stat.textContent = 'The search could not load. Try the full site below.'; return; }
-          if (m.modelFailed) failed = true; else data = m;
-          draw();
-        };
-        worker.onerror = () => { stat.textContent = 'The search could not load. Try the full site below.'; worker = null; };
+    function show() {
+      run++;
+      for (const s of ['A', 'B']) {
+        const c = picked(s), img = $('img' + s);
+        img.src = BASE + 'img/' + c.photo + '-s.webp'; img.alt = c.name; img.style.left = '0';
+        $('time' + s).textContent = ''; img.parentElement.classList.remove('won');
+        $('fact' + s).textContent = [c.hp && c.hp + ' hp', c.torque, 'from ' + money(c.price)].filter(Boolean).join(' · ');
       }
-      worker.postMessage({ id: ++id, question, top: 80 });
+      const by = [...new Set(['A', 'B'].map(s => credits[picked(s).photo]).filter(Boolean).map(c => c.by + ' (' + c.licence + ')'))];
+      $('raceCredit').textContent = by.length ? 'Photos: ' + by.join(', ') + ', Wikimedia Commons.' : '';
+      [...$('lights').children].forEach(l => l.className = '');
+      go.disabled = false; go.textContent = 'Start the race';
+      say.textContent = 'Which one gets to 100 km/h first?';
     }
-    form.addEventListener('submit', e => { e.preventDefault(); ask(input.value); });
-    $('askEgs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) ask(b.textContent); });
-    form.parentElement.querySelectorAll('[name=askMode]').forEach(r => r.addEventListener('change', () => { mode = r.value; draw(); }));
+
+    const wait = ms => new Promise(r => setTimeout(r, still.matches ? 0 : ms));
+    async function race() {
+      show();
+      const me = run, lamps = [...$('lights').children], pair = ['A', 'B'].map(s => ({ s, c: picked(s) }));
+      go.disabled = true; say.textContent = 'Wait for the lights…';
+      for (const l of lamps) { await wait(420); if (me !== run) return; l.className = 'on'; }
+      await wait(500 + Math.random() * 600); if (me !== run) return;
+      lamps.forEach(l => l.className = ''); say.textContent = 'Lights out!';
+      const t0 = performance.now(), slowest = Math.max(pair[0].c.sprint, pair[1].c.sprint);
+      const frame = now => {
+        if (me !== run) return;
+        const t = still.matches ? slowest : Math.min(slowest, (now - t0) / 1000);
+        for (const { s, c } of pair) {
+          const k = Math.min(1, t / c.sprint), img = $('img' + s);
+          img.style.left = 'calc(' + (k * k) + ' * (100% - var(--car)))';
+          $('time' + s).textContent = Math.min(t, c.sprint).toFixed(2) + ' s';
+          if (k === 1 && c.sprint === Math.min(pair[0].c.sprint, pair[1].c.sprint)) img.parentElement.classList.add('won');
+        }
+        if (t < slowest) return void requestAnimationFrame(frame);
+        const [win, lose] = pair.map(x => x.c).sort((x, y) => x.sprint - y.sprint), gap = lose.sprint - win.sprint, extra = win.price - lose.price;
+        say.textContent = gap < 0.005 ? 'Dead heat.' : win.name + ' wins by ' + gap.toFixed(2) + ' s' +
+          (Math.abs(extra) < 0.5 ? ' for about the same money.' : extra > 0 ? ', and starts ' + money(extra) + ' higher.' : ', while starting ' + money(-extra) + ' lower.');
+        go.disabled = false; go.textContent = 'Race again';
+      };
+      requestAnimationFrame(frame);
+    }
+
+    fetch(BASE + 'data/cars.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
+      credits = data.credits;
+      cars = data.cars.filter(c => c.india).map(c => {
+        const i = c.india, g = c.generations[i.generation ?? c.generations.length - 1];
+        return { name: c.brand + ' ' + c.name, sprint: parseFloat(i.more['0 to 100 km/h']), photo: g.photo, hp: i.power && parseInt(i.power), torque: i.torque, price: i.low };
+      }).filter(c => c.sprint > 0 && c.photo && c.name !== 'BMW M4') /* listed M4 time looks wrong: left out until checked */.sort((a, b) => a.name.localeCompare(b.name));
+      for (const [s, start] of [['A', 'BMW M5'], ['B', 'Aston Martin DB12']]) {
+        const sel = $('car' + s);
+        sel.replaceChildren(...cars.map((c, n) => new Option(c.name, n)));
+        sel.value = Math.max(0, cars.findIndex(c => c.name === start));
+        sel.addEventListener('change', show);
+      }
+      go.addEventListener('click', race);
+      show();
+    }).catch(() => { say.textContent = "The cars couldn't load. Refresh to try again."; });
   })();
 
   /* Tool → project trace (every link below is taken from the project cards on this page) */
