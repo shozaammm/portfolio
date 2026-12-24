@@ -815,6 +815,10 @@ html{scroll-behavior:smooth}
 .skip:focus{top:12px}
 /* no forced full height between sections */
 @media(min-width:1px){.slide:not(#hero):not(.work):not(#contact){min-height:0!important}}
+/* drag race and tool picker are separate sections */
+.race{margin-top:clamp(16px,3vh,32px)}
+#tools .trace-wrap{margin-top:clamp(12px,2vh,24px)}
+#tools .trace-list{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
 </style>
 </head>
 <body>
@@ -921,21 +925,24 @@ html{scroll-behavior:smooth}
 <section class="slide" id="lab" data-title="Drag race">
   <div class="kicker rv"><span>Real cars from the database behind my car search</span><span>0 to 100 km/h as listed by Autocar India</span></div>
   <h2 class="h2 rv" style="--d:1">Pick two. Lights out.</h2>
-  <div class="lab-grid">
-    <figure class="fig race rv" style="--d:2">
+  <figure class="fig race rv" style="--d:2">
       <div class="lights" id="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       <div class="lane"><select id="carA" aria-label="First car"></select><div class="road"><img id="imgA" alt=""><b id="timeA"></b></div><p id="factA"></p></div>
       <div class="lane"><select id="carB" aria-label="Second car"></select><div class="road"><img id="imgB" alt=""><b id="timeB"></b></div><p id="factB"></p></div>
       <div class="race-ctl"><button class="pill" id="raceGo" type="button" disabled>Start the race</button><p id="raceSay" aria-live="polite">Loading the cars…</p></div>
       <figcaption>Each car reaches the line in its listed time; how it speeds up on the way is drawn, not measured. Variants of a model differ, and some hybrids list engine power only. <span id="raceCredit"></span></figcaption>
     </figure>
-    <div class="trace-wrap rv" style="--d:3">
-      <h3>Pick a tool, see where I used it</h3>
+</section>
+
+<!-- 4c · TOOLS -->
+<section class="slide" id="tools" data-title="Tools">
+  <div class="kicker rv"><span>Every tool, and the projects it went into</span><span>Pick one</span></div>
+  <h2 class="h2 rv" style="--d:1">Where I used it</h2>
+  <div class="trace-wrap rv" style="--d:3">
       <div class="trace-tools" id="traceTools" role="group" aria-label="Filter projects by tool"></div>
       <ul class="trace-list" id="traceList"></ul>
       <p class="trace-hint" id="traceHint" aria-live="polite">Pick one tool at a time.</p>
     </div>
-  </div>
 </section>
 
 <!-- 5 · WORK -->
